@@ -24,7 +24,7 @@ function AdminLogin() {
   }, [token, user, navigate]);
 
   return (
-    <div className="admin-login-container">  {/* ← Add this wrapper */}
+    <div className="admin-login-container">
       <form onSubmit={submitHandler}>
         <h2>Admin Login</h2>
 

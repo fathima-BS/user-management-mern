@@ -79,18 +79,16 @@ function AdminDashboard() {
     }
   };
 
-  // Delete User
   const deleteUser = async (id) => {
-    if (window.confirm("Delete user?")) {
-      try {
-        await api.delete(`/admin/user/${id}`);
-        toast.success("User deleted!");
-        fetchUsers(search);
-      } catch (error) {
-        toast.error("Failed to delete user");
-      }
-    }
-  };
+  try {
+    await api.delete(`/admin/user/${id}`);
+    toast.success("User deleted successfully!");
+    fetchUsers(search);
+  } catch (error) {
+    toast.error("Failed to delete user");
+  }
+};
+
 
   return (
     <div className="admin-dashboard">

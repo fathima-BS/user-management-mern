@@ -19,7 +19,7 @@ function Home() {
         </div>
       )}
 
-      <h2 className="mb-4">Welcome, {user?.name} 👋</h2>
+      <h2 className="mb-4">Welcome, {user?.name} </h2>
       <p className="mb-6">This is your home page.</p>
 
       <Link to="/profile" className="btn">Go to Profile</Link>

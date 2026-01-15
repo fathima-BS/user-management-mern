@@ -26,8 +26,6 @@ function Login() {
   return (
     <div className="login-container">
       <h2>Sign In</h2>
-      <p className="login-subtitle">Welcome back! Please enter your details.</p>
-
       <form onSubmit={submitHandler} className="login-form">
         <div className="form-group">
           <label htmlFor="email">Email</label>
@@ -36,8 +34,6 @@ function Login() {
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="name@example.com"
-            required
           />
         </div>
 
@@ -48,8 +44,6 @@ function Login() {
             type="password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            placeholder="••••••••"
-            required
           />
         </div>
 
@@ -64,8 +58,6 @@ function Login() {
         <p>
           Don't have an account? <Link to="/register">Sign up</Link>
         </p>
-        {/* Optional: */}
-        {/* <p><Link to="/forgot-password">Forgot password?</Link></p> */}
       </div>
     </div>
   );
