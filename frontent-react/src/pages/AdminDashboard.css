@@ -1,0 +1,137 @@
+.admin-dashboard {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.admin-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.admin-dashboard-title {
+  font-size: 28px;
+}
+
+.admin-add-btn {
+  padding: 10px 20px;
+  background: #000;
+  color: white;
+  border: none;
+  font-weight: 600;
+}
+
+.admin-add-btn:hover {
+  background: #222;
+}
+
+.admin-search-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #000;
+  font-size: 15px;
+}
+
+.admin-search-input:focus {
+  outline: 2px solid #000;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #000;
+  padding: 12px;
+  text-align: left;
+}
+
+.admin-table th {
+  background: #000;
+  color: white;
+  font-weight: 600;
+}
+
+.admin-table button {
+  padding: 6px 14px;
+  margin-right: 8px;
+  font-size: 14px;
+}
+
+.admin-table .edit-btn {
+  background: #000;
+  color: white;
+  border: none;
+}
+
+.admin-table .delete-btn {
+  background: white;
+  color: #000;
+  border: 1px solid #000;
+}
+
+.admin-table button:hover {
+  opacity: 0.85;
+}
+
+/* Modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 32px;
+  border: 2px solid #000;
+  width: 100%;
+  max-width: 420px;
+}
+
+.modal-title {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.modal-form input {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #000;
+}
+
+.modal-form input:focus {
+  outline: 2px solid #000;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-btn-primary {
+  padding: 10px 20px;
+  background: #000;
+  color: white;
+  border: none;
+}
+
+.modal-btn-secondary {
+  padding: 10px 20px;
+  background: white;
+  color: #000;
+  border: 2px solid #000;
+}
