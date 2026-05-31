@@ -25,6 +25,7 @@ function AdminDashboard() {
       setUsers(res.data);
     } catch (error) {
       toast.error("Failed to load users");
+      console.log(error)
     } finally {
       setLoading(false);
     }
